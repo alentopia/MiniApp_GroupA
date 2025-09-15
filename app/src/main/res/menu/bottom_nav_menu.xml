@@ -3,12 +3,12 @@
 
     <item
         android:id="@+id/nav_calculator"
-        android:title="Calculator"
-        android:icon="@drawable/calculator" />
+        android:icon="@drawable/calculator"
+        android:title="Calculator" />
 
     <item
         android:id="@+id/nav_history"
-        android:title="History"
-        android:icon="@drawable/history" />
+        android:icon="@drawable/history"
+        android:title="History" />
 
 </menu>
